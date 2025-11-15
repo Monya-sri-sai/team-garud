@@ -1,0 +1,118 @@
+/* Global body styling */
+body {
+    margin: 0;
+    font-family: 'Arial', sans-serif;
+    color: #333; /* dark text for light background */
+    /* Light pastel gradient */
+    background: linear-gradient(135deg, #e0f7fa, #b2ebf2, #80deea);
+    overflow-x: hidden;
+}
+
+/* Optional: subtle drone icons in background */
+body::before {
+    content: '';
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: url('drone-icon.png'); /* small transparent drone icon */
+    background-repeat: repeat;
+    background-size: 70px;
+    opacity: 0.05; /* very subtle */
+    pointer-events: none;
+    z-index: 0;
+}
+
+/* Section styling */
+section {
+    background-color: rgba(255, 255, 255, 0.8); /* light semi-transparent for readability */
+    color: #333;
+    padding: 50px 20px;
+    margin: 40px auto;
+    border-radius: 15px;
+    max-width: 1000px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+/* Header / Hero Section */
+header {
+    text-align: center;
+    padding: 150px 20px;
+    background: linear-gradient(rgba(255,255,255,0.5), rgba(255,255,255,0.5)), linear-gradient(135deg, #e0f7fa, #b2ebf2, #80deea);
+}
+
+/* Navigation styling */
+nav ul {
+    display: flex;
+    justify-content: center;
+    background-color: rgba(255,255,255,0.9);
+    padding: 10px 0;
+    margin: 0;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+nav ul li {
+    margin: 0 20px;
+}
+
+nav ul li a {
+    color: #00796b; /* dark teal text */
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav ul li a:hover {
+    color: #004d40; /* darker teal on hover */
+}
+
+/* Card styling for projects / team */
+.project-card, .team-member {
+    background-color: rgba(255, 255, 255, 0.9);
+    padding: 20px;
+    margin: 20px 0;
+    border-radius: 10px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    color: #333;
+}
+
+.project-card:hover, .team-member:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+}
+
+/* Contact section simplified */
+#contact {
+    text-align: center;
+    font-size: 1.2rem;
+    background-color: rgba(255,255,255,0.9);
+    padding: 40px 20px;
+    border-radius: 15px;
+}
+
+#contact a {
+    color: #00796b;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+#contact a:hover {
+    color: #004d40;
+}
+header img, header svg {
+    display: block;
+    margin: 0 auto 20px auto;
+}
+
+header h1 {
+    text-align: center;
+    font-size: 2.5rem;
+    margin: 0;
+}
+
+header p {
+    text-align: center;
+    font-size: 1.2rem;
+    margin-top: 5px;
+    color: #333;
+}
